@@ -2,4 +2,6 @@
 
 ## Crafting Manager Pipe
 
+## Upgrade
+
 <WIP>
