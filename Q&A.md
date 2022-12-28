@@ -9,3 +9,14 @@ If you want to changing from LB -> this mod:
 - For Server:
   + Please inform all player to remove Crafting Modules from CM pipe.
   + You may have to retrieve new items back via Creative.
+
+> 2. Why Bridge isn't here?
+
+Both LP and AE2 use different way to transfer item, there is no way to cache the recipe on LP side when server closed.  
+Which cause alot of issue. For storage, please use this setup below.  
+![image](https://user-images.githubusercontent.com/24401452/209745281-05d7af44-1448-48c9-b1d0-3e6b48bdb18a.png)  
+Or  
+![image](https://user-images.githubusercontent.com/24401452/209745358-fa427a94-8c96-443e-926c-ca8d853c17ba.png)  
+![image](https://user-images.githubusercontent.com/24401452/209745384-42352a48-6b8d-47d9-a1e7-a7739ebcb6a9.png)
+
+
