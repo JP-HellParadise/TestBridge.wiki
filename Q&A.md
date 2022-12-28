@@ -14,9 +14,8 @@ If you want to changing from LB -> this mod:
 
 Both LP and AE2 use different way to transfer item, there is no way to cache the recipe on LP side when server closed.  
 Which cause alot of issue. For storage, please use this setup below.  
-![image](https://user-images.githubusercontent.com/24401452/209745281-05d7af44-1448-48c9-b1d0-3e6b48bdb18a.png)  
-Or  
-![image](https://user-images.githubusercontent.com/24401452/209745358-fa427a94-8c96-443e-926c-ca8d853c17ba.png)  
-![image](https://user-images.githubusercontent.com/24401452/209745384-42352a48-6b8d-47d9-a1e7-a7739ebcb6a9.png)
+| 1 | 2 | Modules |
+|:---:|:---:|---|
+| <img src="https://user-images.githubusercontent.com/24401452/209745281-05d7af44-1448-48c9-b1d0-3e6b48bdb18a.png" alt="" height="160" width="160" class="center" /> | <img src="https://user-images.githubusercontent.com/24401452/209745358-fa427a94-8c96-443e-926c-ca8d853c17ba.png" alt="" height="160" width="160" class="center" /> | <img src="https://user-images.githubusercontent.com/24401452/209745384-42352a48-6b8d-47d9-a1e7-a7739ebcb6a9.png" alt="" height="160" width="320" class="center" /> |
 
 
