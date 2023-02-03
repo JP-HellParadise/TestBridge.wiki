@@ -4,6 +4,7 @@ No, just consider this as another mod instead. Since I have to rework some stuff
 And also because how incompatible this mod to other twins.  
 If you want to changing from LB -> this mod:
 - Always backup the world first!!!
+- Test Bridge has build-in data fixer but not guarantee to convert all items correctly (e.g AE2 Crafting Manager will not convert when placing in the world)
 - For Singleplayer:
   + Please remove all Crafting Module(s) from current CM pipe.
   + You may need to turn on cheat to retrieve item back
